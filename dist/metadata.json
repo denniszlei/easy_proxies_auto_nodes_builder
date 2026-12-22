@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T15:07:25.622789+00:00",
+  "generated_at": "2026-12-22T00:29:23.147265+00:00",
   "sources": {
     "subscription": "https://imtaqin.id/api/vpn/sub/all",
     "json": "https://imtaqin.id/api/proxies",
-    "json_updated": "2026-12-21T15:07:23.322Z"
+    "json_updated": "2026-12-22T00:29:21.528Z"
   },
-  "node_count": 13303,
+  "node_count": 13009,
   "protocol_counts": {
-    "http": 5185,
-    "socks5": 7518,
+    "http": 4901,
+    "socks5": 7508,
     "ss": 200,
     "trojan": 200,
     "vmess": 200
